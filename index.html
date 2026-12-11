@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#120d06">
+  <title>Payment Haji Akbar</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="page">
+
+    <div class="topline"></div>
+
+    <header class="brand">
+      <div class="avatar">HA</div>
+      <h1>HAJI AKBAR</h1>
+      <p class="subtitle">OFFICIAL PAYMENT CENTER</p>
+    </header>
+
+    <div class="welcome">
+      <span class="loader"></span>
+      <span>WELCOME DI PAYMENT HAJI AKBAR</span>
+      <span class="loader"></span>
+    </div>
+
+    <!-- QRIS -->
+    <section class="card">
+      <h2 class="section-title">QRIS ALL PAYMENT</h2>
+
+      <div class="qris-area">
+        <div class="qris-logo">▦ QRIS</div>
+
+        <img
+          class="qris-image"
+          src="Qris.jpeg"
+          alt="QRIS Haji Akbar"
+        >
+
+        <p class="hint">
+          Scan QRIS untuk melakukan pembayaran.
+        </p>
+      </div>
+
+      <button class="gold-btn" id="showQris">
+        LIHAT QRIS LEBIH BESAR
+      </button>
+    </section>
+
+    <!-- DANA -->
+    <section class="card">
+      <h2 class="section-title">PEMBAYARAN DANA</h2>
+
+      <div class="method">
+        <div class="dana-logo">DANA</div>
+
+        <div class="method-info">
+          <div class="method-name">DANA E-Wallet</div>
+          <div class="method-caption">
+            Transfer ke nomor berikut
+          </div>
+
+          <div class="number" id="danaNumber">
+            083182386351
+          </div>
+        </div>
+      </div>
+
+      <button class="gold-btn" id="copyDana">
+        SALIN NOMOR DANA
+      </button>
+    </section>
+
+    <p class="note">
+      Pastikan nama penerima dan nominal pembayaran
+      sudah benar sebelum menyelesaikan transaksi.
+    </p>
+
+    <div class="footer">
+      THANK YOU FOR TRUSTING HAJI AKBAR
+    </div>
+
+  </main>
+
+  <!-- POPUP QRIS -->
+  <div class="modal" id="qrisModal">
+    <div class="modal-box">
+      <h2>QRIS ALL PAYMENT</h2>
+
+      <img src="Qris.jpeg" alt="QRIS">
+
+      <button class="close" id="closeQris">
+        TUTUP
+      </button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- MUSIK -->
+  <audio
+    id="backgroundMusic"
+    src="musik.mp3"
+    autoplay
+    loop
+    playsinline>
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
